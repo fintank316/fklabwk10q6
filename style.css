@@ -1,0 +1,73 @@
+/* style.css */
+
+/* Style for the whole page */
+body {
+  font-family: Arial, sans-serif; /* Use a clean font */
+  background-color: #f9f9f9; /* Light background color */
+  display: flex; /* Use flexbox for layout */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  height: 100vh; /* Full screen height */
+}
+
+/* Style for the container box */
+.container {
+  background: #fff; /* White background */
+  padding: 20px; /* Space inside the box */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Soft shadow */
+  width: 300px; /* Fixed width */
+  text-align: center; /* Center text */
+}
+
+/* Style for the input box */
+input {
+  padding: 8px; /* Space inside input */
+  width: 70%; /* Take up most of the width */
+  margin-right: 5px; /* Small space to the right */
+}
+
+/* Style for the add button */
+button {
+  padding: 8px 12px; /* Space inside button */
+  background-color: #28a745; /* Green background */
+  color: white; /* White text */
+  border: none; /* No border */
+  border-radius: 4px; /* Rounded corners */
+  cursor: pointer; /* Pointer when hovering */
+}
+
+/* Change button color when hovered */
+button:hover {
+  background-color: #218838; /* Darker green */
+}
+
+/* Style for the list */
+ul {
+  list-style-type: disc; /* Bulleted list */
+  padding-left: 20px; /* Space on left */
+  margin-top: 15px; /* Space above list */
+}
+
+/* Style for each list item */
+li {
+  margin: 5px 0; /* Space between items */
+  display: flex; /* Flexbox for layout */
+  justify-content: space-between; /* Space between text and button */
+  align-items: center; /* Align items vertically */
+}
+
+/* Style for remove button */
+.remove-btn {
+  background-color: #dc3545; /* Red background */
+  color: white; /* White text */
+  border: none; /* No border */
+  padding: 4px 8px; /* Small padding */
+  border-radius: 4px; /* Rounded corners */
+  cursor: pointer; /* Pointer when hovering */
+}
+
+/* Change remove button color when hovered */
+.remove-btn:hover {
+  background-color: #c82333; /* Darker red */
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html> <!-- This tells the browser the type of document -->
+<html lang="en"> <!-- The page language is English -->
+<head>
+  <meta charset="UTF-8"> <!-- Sets character encoding so text displays correctly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page look good on phones -->
+  <title>Grocery List App</title> <!-- Title shown in the browser tab -->
+  <link rel="stylesheet" href="style.css"> <!-- Connects the CSS file for styling -->
+</head>
+<body>
+  <div class="container"> <!-- A box to hold everything neatly -->
+    <h1>Grocery List</h1> <!-- Page heading -->
+
+    <!-- Input field where user types item -->
+    <input type="text" id="itemInput" placeholder="Enter grocery item">
+    <!-- Button to add the item -->
+    <button onclick="addItem()">Add Item</button>
+
+    <!-- Unordered list to show grocery items -->
+    <ul id="groceryList"></ul>
+  </div>
+
+  <script src="script.js"></script> <!-- Connects the JavaScript file for functionality -->
+</body>
+</html>
